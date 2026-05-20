@@ -205,13 +205,3 @@ http://localhost:5000
 - Analytics Dashboard
 
 ---
-
-## Author
-
-Amit Sain
-
-GitHub:
-https://github.com/amitsain001
-
-Live Project Link:
-https://team-task-manager-production-bdf5.up.railway.app/auth/login
